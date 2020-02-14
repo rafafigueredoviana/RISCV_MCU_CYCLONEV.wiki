@@ -18,7 +18,6 @@
 
   sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386
 
-  sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386
 
 ```
 * Download and compile freetype lib
@@ -40,7 +39,7 @@
 
   copy objs/.libs/ content to /lib32 folder
 
-  cp freetype-2.4.12/objs/.libs/libfreetype.so* /lib32
+  cp objs/.libs/libfreetype.so* /lib32
 ```
 
 * Export modelsim path (.bashrc)
